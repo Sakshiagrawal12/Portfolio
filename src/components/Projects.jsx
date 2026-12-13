@@ -12,13 +12,13 @@ const projects = [
   },
   {
     number: "02",
-    title: "TaskFlow",
-    category: "WEB DEVELOPMENT",
+    title: "Multi-Document RAG Assistant",
+    category: "GENERATIVE AI / RAG",
     description:
-      "A task management application with task creation, editing, deletion, filtering, search, sorting and local storage persistence.",
-    technologies: ["React", "JavaScript", "CSS", "React Hook Form"],
+      "A Retrieval-Augmented Generation system that processes multiple documents and enables users to retrieve relevant information through natural language queries.",
+    technologies: ["Python", "RAG", "Embeddings", "Vector Database"],
     status: "In Progress",
-    icon: "▤"
+    icon: "⌕"
   },
   {
     number: "03",
@@ -29,7 +29,20 @@ const projects = [
     technologies: ["Python", "Audio Processing", "Speech Recognition"],
     status: "In Progress",
     icon: "⌁"
+  },
+  
+  {
+    number: "04",
+    title: "TaskFlow",
+    category: "WEB DEVELOPMENT",
+    description:
+      "A task management application with task creation, editing, deletion, filtering, search, sorting and local storage persistence.",
+    technologies: ["React", "JavaScript", "CSS", "React Hook Form"],
+    status: "In Progress",
+    icon: "▤"
   }
+  
+  
 ];
 
 function Projects() {
